@@ -1,14 +1,28 @@
-import React from 'react'
-import styles from './Header.module.css'
+import React from 'react';
+import Link from 'next/link';
+import styles from './Header.module.css';
 
-function Header() {
+export default function Header() {
   return (
-    <div className={styles.header__wrapper}>
-        <div className={styles.header__contents}>
-            <h1 className={styles.header__title}>竹内悠斗のポートフォリオ</h1>
-        </div>
-    </div>
-  )
-}
+    <header className={styles.header}>
+      <div className={styles.left}>
+        <Link href="/" className={styles.brand}>
+          YUTO TAKEUCHI <span className={styles.slash}>/</span> STUDENT
+        </Link>
+        <span className={styles.meta}>TOKYO, JP // PORTFOLIO 2026</span>
+      </div>
 
-export default Header
+      <nav className={styles.nav}>
+        <Link href="/" className={styles.navItem}>
+          <span className={styles.num}>00</span> TOP
+        </Link>
+        <Link href="/about" className={styles.navItem}>
+          <span className={styles.num}>01</span> ABOUT
+        </Link>
+        <Link href="/works" className={styles.navItem}>
+          <span className={styles.num}>02</span> WORKS
+        </Link>
+      </nav>
+    </header>
+  );
+}
