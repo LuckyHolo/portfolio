@@ -1,26 +1,34 @@
-@import "tailwindcss";
-
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-color: #f7f7f5;
+  --text-color: #111111;
+  --sub-text: #555555;
+  --border-color: #111111;
+  --accent-color: #e2ff3b; /* 雑誌風のネオンイエロー */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* サイト全体を囲む太い黒線の外枠（雑誌の誌面イメージ） */
+.site-frame {
+  max-width: 1120px;
+  margin: 24px auto;
+  border: 2px solid var(--border-color);
+  background-color: #ffffff;
 }
