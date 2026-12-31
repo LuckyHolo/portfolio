@@ -19,7 +19,6 @@ npm run dev
 ブラウザで <http://localhost:3000> を開いてください。
 
 ## 使用技術
-
 - Next.js
 - TypeScript
 - CSS Modules
