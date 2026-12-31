@@ -10,9 +10,17 @@
   letter-spacing: 0.05em;
 }
 
-.tags {
-  display: flex;
-  gap: 12px;
-  font-size: 0.75rem;
-  color: #666666;
+.footer__copy {
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .footer {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer__copy {
+    font-size: 0.75rem;
+  }
 }

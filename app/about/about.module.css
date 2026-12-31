@@ -1,0 +1,99 @@
+.about__header {
+  padding: 32px 24px;
+  border-bottom: 2px solid #111111;
+  background-color: #ffffff;
+}
+
+.about__subLabel {
+  display: inline-block;
+  background-color: #e2ff3b;
+  border: 1.5px solid #111111;
+  font-size: 0.75rem;
+  font-weight: 900;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+  letter-spacing: 0.05em;
+}
+
+.about__title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+}
+
+.about__row {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  border-bottom: 2px solid #111111;
+}
+
+.about__rowLast {
+  border-bottom: none;
+}
+
+.about__sideNum {
+  border-right: 2px solid #111111;
+  font-size: 2rem;
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  padding-top: 24px;
+  background-color: #fafafa;
+}
+
+.about__content {
+  padding: 28px 24px;
+}
+
+.about__name {
+  font-size: 1.5rem;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.about__enName {
+  font-size: 1rem;
+  color: #666666;
+  font-weight: 700;
+}
+
+.about__bio {
+  font-size: 0.95rem;
+  color: #333333;
+  line-height: 1.8;
+  max-width: 720px;
+  white-space: pre-line;
+}
+
+.about__sectionTitle {
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+}
+
+.about__skillGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+}
+
+.about__skillBox {
+  border: 2px solid #111111;
+  padding: 16px;
+  background-color: #fafafa;
+}
+
+.about__skillBox h4 {
+  font-size: 0.85rem;
+  font-weight: 900;
+  margin-bottom: 8px;
+  border-bottom: 1.5px solid #111111;
+  padding-bottom: 4px;
+}
+
+.about__skillBox p {
+  font-size: 0.85rem;
+  color: #444444;
+  line-height: 1.5;
+}

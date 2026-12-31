@@ -4,6 +4,7 @@ export type Work = {
   category: string;
   summary: string;
   description: string;
+  image: string;
   techs: string[];
   points: string;
 };
@@ -15,6 +16,7 @@ export const worksData: Work[] = [
     category: 'Next.js',
     summary: '自治体と政治を繋げて、問題点に対して議員とマッチングをしてより良い街づくりに貢献するサービス',
     description: '住民と政治は繋がりが少ないので住民も街づくりに参加できるようにと作りました。Next.jsとFireBaseを採用しています。',
+    image: '/image/image1.png',
     techs: ['Next.js', 'JavaScript', 'CSS Modules'],
     points: 'FireBase、GoogleApiを使ってどこでも使えるようにしています。'
   },
@@ -24,6 +26,7 @@ export const worksData: Work[] = [
     category: 'Python',
     summary: 'Flaskを使ったゲームのスキンを購入することが出来るサービス',
     description: 'FlaskとStripeを使ったサイトです。Stripeで実際にテスト決済できるところまで制作しました。',
+    image: '/image/image2.png',
     techs: ['Python/Flask', 'html/css', 'Stripe'],
     points: 'バックエンドのサーバー処理とフロント側の画面テンプレートを連携させる土台作りや、チームでの共同開発を経験しました。'
   },
@@ -31,17 +34,19 @@ export const worksData: Work[] = [
     slug: 'hololive-fan-site',
     title: 'ホロライブ非公式ファンサイト',
     category: 'Webデザイン',
-    summary: 'ホロライブを紹介するための非公式ファンサイト',
-    description: 'ホロライブ所属タレントの魅力や配信情報を分かりやすく伝えられるよう、トップページやタレント紹介の構成を考えて制作しました。',
+    summary: 'ホロライブの非公式ファンサイト',
+    description: 'ホロライブの魅力を分かりやすく伝えられるよう、トップページやタレント紹介の構成を考えて制作しました。',
+    image: '/image/image3.png',
     techs: ['HTML', 'CSS', 'JavaScript'],
-    points: 'ファンにとって見やすいレイアウトと導線を意識し、レスポンシブ対応した静的Webサイトとして制作しました。'
+    points: '公式サイトのようなファンにとって見やすいレイアウトと導線を意識し制作しました。'
   },
   {
     slug: 'station-ec-site',
     title: '駅のECサイト',
     category: 'ECサイト',
-    summary: '駅関連の商品やグッズを購入できるECサイト',
-    description: '商品一覧から詳細ページ、カートへの導線までを考慮して制作した駅テーマのECサイトです。',
+    summary: '駅を購入できるECサイト',
+    description: '今までにないECサイトを作りたく、駅を買うECサイトを作成しました。',
+    image: '/image/image4.png',
     techs: ['HTML', 'CSS', 'JavaScript'],
     points: '商品情報を見やすく整理し、ユーザーが目的の商品へスムーズにアクセスできる画面設計を意識しました。'
   },
@@ -49,9 +54,11 @@ export const worksData: Work[] = [
     slug: 'oozora-subaru-fan-site',
     title: '大空スバル非公式ファンサイト',
     category: 'Webデザイン',
-    summary: '一年生に制作した、大空スバルの魅力を紹介する非公式ファンサイト',
-    description: '大空スバルさんのプロフィールや配信、活動を紹介するサイトを制作しました。初期の制作経験を活かし、見やすい構成とデザインを意識しています。',
+    summary: '一年生の時に制作した、大空スバルの非公式ファンサイト',
+    description: `大空スバルのプロフィールや配信や魅力を紹介するサイトを制作しました。
+    学校が始まってすぐの時に作っているので初心者らしいデザインやそんな中でも見やすいように作りました。`,
+    image: '/image/image5.png',
     techs: ['HTML', 'CSS', 'JavaScript'],
-    points: 'Web制作の基礎であるページ構成、デザイン、コーディングを一通り経験し、レスポンシブな画面作りを学びました。'
+    points: 'Web制作の基礎であるページ構成、デザイン、コーディングを一通り経験し、誰でも伝わりコンセプトを持ったサイトになるように工夫しました。'
   }
 ];

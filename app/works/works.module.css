@@ -1,0 +1,86 @@
+.works__header {
+  padding: 32px 24px;
+  border-bottom: 2px solid #111111;
+  background-color: #ffffff;
+}
+
+.works__subLabel {
+  display: inline-block;
+  background-color: #e2ff3b;
+  border: 1.5px solid #111111;
+  font-size: 0.75rem;
+  font-weight: 900;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+  letter-spacing: 0.05em;
+}
+
+.works__title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+}
+
+.works__filterBar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 2px solid #111111;
+  background-color: #fafafa;
+  flex-wrap: wrap;
+}
+
+.works__filterLabel {
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+
+.works__buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.works__filterBtn {
+  background-color: #ffffff;
+  color: #111111;
+  border: 1.5px solid #111111;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: background-color 0.15s;
+}
+
+.works__filterBtn:hover {
+  background-color: #e2ff3b;
+}
+
+.works__filterBtnActive {
+  background-color: #111111;
+  color: #e2ff3b;
+}
+
+.works__filterBtnActive:hover {
+  background-color: #111111;
+  color: #e2ff3b;
+}
+
+.works__gridArea {
+  padding: 28px 24px;
+}
+
+.works__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 700px) {
+  .works__grid {
+    grid-template-columns: 1fr;
+  }
+}
